@@ -30,7 +30,7 @@ spec:
               - ALL
           privileged: false
           readOnlyRootFilesystem: true
-        image: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/adservice:v0.10.7
+        image: us-central1-docker.pkg.dev/kcna-2026-demos/fleet-scope/adservice:v0.10.7-brotli1@sha256:de76ef69779da5238c1a7ef40a8727d42d011c193b3920db13c48c85e0aefc3a
         ports:
         - containerPort: 9555
         env:
