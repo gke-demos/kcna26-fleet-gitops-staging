@@ -15,6 +15,7 @@ spec:
         app: currencyservice
     spec:
       serviceAccountName: currencyservice
+      automountServiceAccountToken: false
       terminationGracePeriodSeconds: 5
       securityContext:
         fsGroup: 1000
