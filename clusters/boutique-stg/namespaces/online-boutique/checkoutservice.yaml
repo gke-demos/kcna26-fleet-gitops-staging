@@ -15,6 +15,7 @@ spec:
         app: checkoutservice
     spec:
       serviceAccountName: checkoutservice
+      automountServiceAccountToken: false
       securityContext:
         fsGroup: 1000
         runAsGroup: 1000
