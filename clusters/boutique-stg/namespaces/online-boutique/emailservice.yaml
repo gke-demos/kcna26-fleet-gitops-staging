@@ -15,6 +15,7 @@ spec:
         app: emailservice
     spec:
       serviceAccountName: emailservice
+      automountServiceAccountToken: false
       terminationGracePeriodSeconds: 5
       securityContext:
         fsGroup: 1000
