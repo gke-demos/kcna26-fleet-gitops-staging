@@ -14,6 +14,7 @@ spec:
       labels:
         app: productcatalogservice
     spec:
+      automountServiceAccountToken: false
       serviceAccountName: productcatalogservice
       terminationGracePeriodSeconds: 5
       securityContext:
