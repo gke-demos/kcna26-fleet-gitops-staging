@@ -17,6 +17,7 @@ spec:
       annotations:
         sidecar.istio.io/rewriteAppHTTPProbers: "true"
     spec:
+      automountServiceAccountToken: false
       serviceAccountName: frontend
       securityContext:
         fsGroup: 1000
